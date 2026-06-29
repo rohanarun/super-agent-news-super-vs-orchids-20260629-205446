@@ -1,0 +1,236 @@
+/* Design tokens */
+:root {
+  --paper: #f7f5ef;
+  --ink: #0a0a0a;
+  --muted: #68645d;
+  --white: #ffffff;
+  --line: rgba(10,10,10,0.12);
+  --radius-xl: 34px;
+  --radius-lg: 22px;
+  --shadow-soft: 0 28px 80px rgba(24,22,18,0.12);
+  --shadow-hard: 0 26px 80px rgba(0,0,0,0.18);
+  --ease: cubic-bezier(0.16,1,0.3,1);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Cabinet Grotesk', system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(10,10,10,0.05), transparent 60%),
+    radial-gradient(900px 500px at 80% 10%, rgba(10,10,10,0.04), transparent 55%),
+    var(--paper);
+}
+
+.page {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.ambient-grid {
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(10,10,10,0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(10,10,10,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.paper-noise {
+  position: fixed;
+  inset: 0;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4"/></filter><rect width="200" height="200" filter="url(%23n)" opacity="0.03"/></svg>');
+  pointer-events: none;
+  z-index: 1;
+}
+
+.shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  position: relative;
+  z-index: 2;
+}
+
+.nav {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 12px 18px;
+  background: rgba(247,245,239,0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 999px;
+  box-shadow: var(--shadow-soft);
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.brand img {
+  width: 28px;
+  height: 28px;
+}
+
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.btn-black {
+  background: var(--ink);
+  color: var(--white);
+  box-shadow: var(--shadow-hard);
+}
+
+.btn-white {
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero {
+  padding: 160px 0 120px;
+  text-align: center;
+}
+
+.hero h1 {
+  max-width: 1120px;
+  margin: 0 auto 24px;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.05;
+}
+
+.hero-sub {
+  max-width: 760px;
+  margin: 0 auto 36px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 60px;
+}
+
+.media-frame {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-hard);
+  aspect-ratio: 16 / 9;
+}
+
+.media-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chapter {
+  padding: 120px 0;
+}
+
+.chapter h2 {
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 32px;
+}
+
+.compare-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-soft);
+}
+
+.compare-card.highlight {
+  border: 2px solid var(--ink);
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  grid-auto-flow: dense;
+}
+
+.bento-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.bento-card.span-2 {
+  grid-column: span 2;
+}
+
+.market-list {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0;
+}
+
+.market-list li {
+  margin-bottom: 12px;
+}
+
+.cta-band {
+  padding: 120px 0;
+  text-align: center;
+  background: linear-gradient(180deg, transparent, rgba(10,10,10,0.04));
+}
+
+@media (max-width: 900px) {
+  .bento {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 140px;
+  }
+  .hero-actions {
+    flex-direction: column;
+  }
+}
