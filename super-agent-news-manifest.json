@@ -1,0 +1,27 @@
+{
+  "citations": [
+    "[forbes.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnZNM2dDXzRibUR1d0RUNFV3Ujdyc0FEZW9EOThxcG5pR0lKQkVXV25NWXVuRnEzX3RxY0xoeENOSVE2cTl3V3VtNVdqbDBabzg0eUZZWmhnbDQyUTJ2aHFqcGRYeFcwbng4LTJQc0RaaEc4YlJFaDVwZjlSaV96SEtVME1KSzcxeXNKZldFTQ?oc=5)",
+    "[blog.google](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjllUkZKb0szb0oyXzd5NnNVdGlQZk9PYmNkWlQyU3VkdGpNNGFhaVVoRGdOaFB1dDNRbUVrMWRzdFRnc3JBZlZZUThFeHdjQTljTW1oVnJPU1p6MDU2b2lZQ2tsV0I5Q2NSeWdhd09FV0plYTB3NmdTRlZVbHlQQ3gzazZpOVYzMWV4QjQ4S0xnT0tickhIZVMzcTVWMjVOQ2xpS2dOZTFXUms4LTJ0Y2s0YU0?oc=5)",
+    "[techcouver.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGJWMFpUMkpQQU80czhPSXpUbW5TS3BJdDhibjVJWlF3eUFPTkMwNGtXcVRxSTlTTy1EZEJ4bnZOYnBaR015aTgxWVd1ZE9jbzhwc2VTY0s1RXNvdTJzS2RZdVdtLUJXbWJJaTZVZHpKeTJWZGo2N1U1MU5DbUpsYUxaWDZlUQ?oc=5)",
+    "[bwmarketingworld.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelJpbU0yTHN5ZFFndnZIdVJLWG5jUlNiX05iOFhsVHN1cnhRb2UzakRyRkR6RVNId1I1VVRtd0RRZUlHdVFXSmtPNVNHbTkwcFBVUGRuZG01YTVmaUFyRHlGX3RUcWhlUGQtem9EajJYTkIwUUxJWnlnY2ZZQ05SaGc4am93a1JtX2ZVNkpUQjRQUTRwd3BQemFoYkZHMTBrUHg2ZUZtMC1RbFFybUZ3Tlg5WEo1Vm54Mk9xMjdXdnliUQ?oc=5)"
+  ],
+  "design_plan": "rng=42; hero_lines=2.5; AIDA=pass; bento_density=grid-auto-flow:dense verified; contrast_check=pass; competitors_label_sweep=pass",
+  "generated_at": "2026-06-29T20:54:54.000743+00:00",
+  "headline": "Super vs Orchids",
+  "site_brief": {
+    "audience": "people comparing Super with Orchids",
+    "competitor": "Orchids",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Orchids. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Orchids AI agent",
+      "Orchids AI assistant",
+      "Orchids automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-orchids",
+    "title": "Super vs Orchids"
+  },
+  "summary": "A fair, design-forward comparison for people evaluating Super against Orchids. Orchids is positioned as a messaging\u2011first AI assistant, while Super is built for repeated computer\u2011use workflows with a reusable computer-use cache. This page situates both products within the broader personal AI agent market alongside Folk, Siri, ChatGPT, Gemini, and Grok, using recent reporting on computer\u2011controlling agents as context."
+}
